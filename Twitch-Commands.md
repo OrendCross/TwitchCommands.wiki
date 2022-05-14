@@ -3,21 +3,19 @@
 ## Song Request:
 
 ### !SongRequest
-> Requests a song on stream, can be a phrase, YouTube link, or YouTubeID.
-
-> Usage: `!SongRequest https://www.youtube.com/watch?v=dQw4w9WgXcQ`
-
+> Requests a song on stream, can be a phrase, YouTube link, or YouTubeID.<br>
+> Usage: `!SongRequest https://www.youtube.com/watch?v=dQw4w9WgXcQ`<br>
 > Alias: !sr
 
 ### !Queue
-> Returns a link to the current song queue.
+> Returns a link to the current song queue.<br>
 > Alias: !songlist
 
 ### !WrongSong
 > Removes your last requested song from the queue.
 
 ### !CurrentSong
-> Display the current playing song.
+> Display the current playing song.<br>
 > Alias: !cs
 
 ### !NextSong
@@ -48,7 +46,7 @@
 ## Fun:
 
 ### !8Ball
-> Consult the magic 8ball with your woes.
+> Consult the magic 8ball with your woes.<br>
 > Usage: `!8ball Is chat cute?`
 
 ### !Lurk
@@ -58,19 +56,19 @@
 > Return from the shadows.
 
 ### !Quote
-> Quote the stream, and have it appear in the #Quotes channel in the Discord!
-> Usage: `!Quote You *don't* see the s** appeal of megamind?! - OrendCross`
+> Quote the stream, and have it appear in the #Quotes channel in the Discord!<br>
+> Usage: `!Quote You *don't* see the s** appeal of megamind?! - OrendCross`<br>
 > This is an actual quote.  Help.
 
 ### !Bonk
-> Bonk someone!
+> Bonk someone!<br>
 > Usage: `!Bonk Naraenda`
 
 ### !TopBonk
 > See the top 10 most bonked people of the stream- you won't believe number 4!
 
 ### !Pat
-> Give someone a headpat!
+> Give someone a headpat!<br>
 > Usage: `!Pat Naraenda`
 
 ### !TopPat
