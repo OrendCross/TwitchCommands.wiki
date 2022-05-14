@@ -4,7 +4,7 @@
 
 ### !SongRequest
 > Requests a song on stream, can be a phrase, YouTube link, or YouTubeID.
-> Usage: `!SongRequest`
+> Usage: `!SongRequest https://www.youtube.com/watch?v=dQw4w9WgXcQ`
 > Alias: !sr
 
 ### !Queue
@@ -47,6 +47,7 @@
 
 ### !8Ball
 > Consult the magic 8ball with your woes.
+> Usage: `!8ball Is chat cute?`
 
 ### !Lurk
 > Let everyone know you're going to seep into the shadows, but you'll still be watching- nay, waiting...
@@ -56,15 +57,19 @@
 
 ### !Quote
 > Quote the stream, and have it appear in the #Quotes channel in the Discord!
+> Usage: `!Quote You *don't* see the s** appeal of megamind?! - OrendCross`
+> This is an actual quote.  Help.
 
 ### !Bonk
 > Bonk someone!
+> Usage: `!Bonk Naraenda`
 
 ### !TopBonk
 > See the top 10 most bonked people of the stream- you won't believe number 4!
 
 ### !Pat
 > Give someone a headpat!
+> Usage: `!Pat Naraenda`
 
 ### !TopPat
 > See the top 10 most headpatted people ^.^
