@@ -4,6 +4,7 @@
 
 ### !SongRequest
 > Requests a song on stream, can be a phrase, YouTube link, or YouTubeID.
+> Usage: `!SongRequest`
 > Alias: !sr
 
 ### !Queue
@@ -62,7 +63,7 @@
 ### !TopBonk
 > See the top 10 most bonked people of the stream- you won't believe number 4!
 
-### !pat
+### !Pat
 > Give someone a headpat!
 
 ### !TopPat
