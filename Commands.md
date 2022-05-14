@@ -65,11 +65,11 @@
 > Usage: `!Bonk Naraenda`
 
 ### !TopBonk
-> See the top 10 most bonked people of the stream- you won't believe number 4!
+> See the top 10 most bonked people of the stream.
 
 ### !Pat
 > Give someone a headpat!<br>
 > Usage: `!Pat Naraenda`
 
 ### !TopPat
-> See the top 10 most headpatted people ^.^
+> See the top 10 most headpatted people of the stream.
