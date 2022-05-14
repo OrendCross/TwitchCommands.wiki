@@ -4,7 +4,9 @@
 
 ### !SongRequest
 > Requests a song on stream, can be a phrase, YouTube link, or YouTubeID.
+
 > Usage: `!SongRequest https://www.youtube.com/watch?v=dQw4w9WgXcQ`
+
 > Alias: !sr
 
 ### !Queue
