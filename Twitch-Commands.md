@@ -20,4 +20,50 @@
 ### !NextSong
 > Display the next song in the queue.
 
+## Socials:
 
+### !Discord
+> Displays a link to our Discord, Orend's Grotto. https://discord.gg/9QFQS7GTJZ
+
+### !Twitter
+> Displays a link to my Twitter.
+
+### !Socials
+> Displays a link to my linktree, everything in one.
+
+## Information:
+
+### !World
+> If I'm streaming VRChat, this will provide a link to my current VRChat world location.
+
+### !Followage
+> See how long you have been following my channel.
+
+### !Uptime
+> See how long the current streaming session has gone for.
+
+## Fun:
+
+### !8Ball
+> Consult the magic 8ball with your woes.
+
+### !Lurk
+> Let everyone know you're going to seep into the shadows, but you'll still be watching- nay, waiting...
+
+### !UnLurk
+> Return from the shadows.
+
+### !Quote
+> Quote the stream, and have it appear in the #Quotes channel in the Discord!
+
+### !Bonk
+> Bonk someone!
+
+### !TopBonk
+> See the top 10 most bonked people of the stream- you won't believe number 4!
+
+### !pat
+> Give someone a headpat!
+
+### !TopPat
+> See the top 10 most headpatted people ^.^
