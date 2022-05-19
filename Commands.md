@@ -73,3 +73,10 @@
 
 ### !TopPat
 > See the top 10 most headpatted people of the stream.
+
+### !Boop
+> Give someone a Boop!<br>
+> Usage: `!Boop Naraenda`
+
+### !TopBoop
+> See the top 10 most booped people of the stream.
