@@ -29,6 +29,9 @@
 ### !Twitter
 > Displays a link to my Twitter.
 
+### !Wishlist
+> Displays a link to my Throne.
+
 ### !Socials
 > Displays a link to my linktree, everything in one.
 
